@@ -1,3 +1,4 @@
+76a43ecf016b410c440772f0f93d12fd9537d54238739249ffc9af2748a4605f  ./.github/workflows/release.yml
 94a42284463e9fcf47134c08414ddce1f665f202979995415f85a07724d3a86e  ./certificate/anf-construction.json
 97efc83d975da0dd2f586e7cdf36baf4ac52b200e81d88fc25f88384ec0f572c  ./certificate/verify_anf_structure.py
 ded2f4f2f8cbe659c3e1551ca6b0fe15bd9458c49fbbd089592fe80b38dd6545  ./CITATION.cff

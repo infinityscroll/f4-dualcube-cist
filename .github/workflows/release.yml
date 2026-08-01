@@ -1,0 +1,54 @@
+name: verify-and-release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify repository checksums
+        run: shasum -a 256 -c SHA256SUMS
+
+      - name: Run solver-free verifiers on a clean runner
+        run: |
+          python3 certificate/verify_anf_structure.py certificate/anf-construction.json
+          python3 witness/verify_anf_witness.py witness/results-anf-degree3-10terms.json
+
+      - name: Confirm verifiers refuse assertion-stripped mode
+        run: |
+          ! python3 -O certificate/verify_anf_structure.py certificate/anf-construction.json
+          ! python3 -O witness/verify_anf_witness.py witness/results-anf-degree3-10terms.json
+
+      - name: Build the note PDF from source
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq texlive-latex-recommended texlive-latex-extra
+          cd paper
+          pdflatex -interaction=nonstopmode f4-cist-note.tex
+          pdflatex -interaction=nonstopmode f4-cist-note.tex
+
+      - name: Package release artifacts
+        run: |
+          mkdir -p dist
+          cp certificate/anf-construction.json certificate/verify_anf_structure.py dist/
+          cp witness/results-anf-degree3-10terms.json witness/verify_anf_witness.py dist/
+          cp paper/f4-cist-note.pdf SHA256SUMS CITATION.cff LICENSE dist/
+          tar --exclude=.git --exclude=dist -czf "dist/f4-dualcube-cist-${GITHUB_REF_NAME}.tar.gz" .
+          cd dist && shasum -a 256 * > RELEASE-SHA256SUMS
+
+      - name: Create timestamped release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --title "f4-dualcube-cist $GITHUB_REF_NAME" \
+            --notes "Timestamped release of the F4 dual-cube CIST certificate. All solver-free verifiers passed in CI on a clean runner before this release was created (see the attached workflow run log for this tag). Verify locally with: python3 verify_anf_structure.py anf-construction.json"
