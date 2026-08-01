@@ -8,8 +8,8 @@ which proves existence for every dimension `n ≥ 5` and impossibility for
 `n ≤ 3`. Together with those results, this case completes the
 classification: **the dual-cube `F_n` has two CISTs exactly when `n ≥ 4`.**
 
-The case is extremal: two edge-disjoint spanning trees use 254 of the 256
-edges.
+The case is tight on edges: two spanning trees of a 128-vertex graph use
+254 edges, so only two of `F_4`'s 256 edges are unused.
 
 ## The construction
 
@@ -35,6 +35,10 @@ python3 certificate/verify_anf_structure.py certificate/anf-construction.json
 python3 witness/verify_anf_witness.py witness/results-anf-degree3-10terms.json
 ```
 
+Both verifiers use Python assertions and therefore refuse to run under
+`-O`/`PYTHONOPTIMIZE` (they exit with `FAIL` rather than silently skipping
+checks).
+
 The first verifier rebuilds `F_4` from its bit definition, evaluates the
 polynomial, reconstructs both trees, and directly checks all 8,128 vertex
 pairs for edge-disjoint, internally vertex-disjoint tree paths.
@@ -47,13 +51,15 @@ internal in exactly one tree):
 - all 127 nonconstant affine rules on the seven bits are infeasible;
 - degree-≤2 ANF is infeasible (degree 3 is the minimum ANF degree in the
   model);
-- degree-≤3 ANF with at most nine nonconstant terms is infeasible — the
-  displayed ten-term rule is model-minimal;
+- degree-≤3 ANF with at most nine nonconstant terms is infeasible, so ten
+  terms is the minimum term count **among degree-≤3 rules** in the model
+  (sparser rules of higher degree were not excluded);
 - separable rules `f(x0..x2) ⊕ g(x3..x5) ⊕ α·x6` and eight tested
   relation-based rules are infeasible.
 
-These are exact solver outcomes for the stated finite models, not claims
-about arbitrary descriptions or arbitrary pairs of CISTs.
+These are exact solver outcomes for the stated finite models — not
+solver-independent certificates, and not claims about arbitrary
+descriptions or arbitrary pairs of CISTs. See `searches/ENVIRONMENT.md`.
 
 ## Layout
 

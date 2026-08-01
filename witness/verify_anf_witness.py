@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact standard-library verifier for a low-degree-ANF F4 CIST witness."""
+"""Exact verifier for the fixed ten-term cubic-ANF F4 CIST witness."""
 
 from __future__ import annotations
 
@@ -8,6 +8,10 @@ import collections
 import hashlib
 import json
 from pathlib import Path
+
+
+if not __debug__:
+    raise SystemExit("FAIL: verifier checks require Python without -O/PYTHONOPTIMIZE")
 
 
 NV = 128
@@ -91,7 +95,9 @@ def main() -> None:
     assert isinstance(monomials, list) and monomials
     assert all(isinstance(m, int) and 1 <= m < 128 for m in monomials)
     assert len(monomials) == len(set(monomials))
-    assert max((bin(m).count("1") for m in monomials), default=0) <= data["max_anf_degree"]
+    actual_degree = max((bin(m).count("1") for m in monomials), default=0)
+    assert data["max_anf_degree"] == actual_degree == 3
+    assert len(monomials) == 10
     term_cap = data.get("maximum_nonconstant_terms_constraint")
     assert term_cap is None or len(monomials) <= term_cap
     trees = [
@@ -129,7 +135,7 @@ def main() -> None:
                 "internal_vertex_counts": [len(item) for item in internal],
                 "unused_edges": [list(edge) for edge in sorted(unused)],
                 "all_unordered_pair_path_checks": pair_checks,
-                "verdict": "PASS: cubic-ANF partition and fixed edges define two F4 CISTs",
+                "verdict": "PASS: ten-term cubic-ANF partition and fixed edges define two F4 CISTs",
             },
             indent=2,
         )

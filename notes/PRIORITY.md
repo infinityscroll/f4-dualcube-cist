@@ -36,9 +36,11 @@ risk:
    `Q_3`, which is not complete; moreover `Q_3` has 12 edges, fewer than the
    14 required for two edge-disjoint spanning trees on 8 vertices, so any
    hypothesis demanding per-cluster tree pairs fails structurally.
-3. **Expert corroboration**: the 2026 preprint's bibliography contains the
-   2020 DOI while its text still declares `F_4` unresolved; its authors
-   include a CIST specialist (Togni).
+3. **Circumstantial corroboration**: the 2026 preprint's bibliography
+   contains the 2020 DOI while its text still declares `F_4` unresolved,
+   and its authors include a CIST specialist (Togni). A bibliography entry
+   is not a reading of the theorem, so this is circumstantial evidence
+   only.
 
 Residual due diligence before any strengthened novelty wording: read the 2020
 theorem in full through institutional IEEE access, and complete the audit's

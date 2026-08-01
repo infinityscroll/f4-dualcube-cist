@@ -16,6 +16,10 @@ import json
 from pathlib import Path
 
 
+if not __debug__:
+    raise SystemExit("FAIL: verifier checks require Python without -O/PYTHONOPTIMIZE")
+
+
 N = 128
 CLASS_BIT = 6
 
