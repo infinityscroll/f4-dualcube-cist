@@ -1,10 +1,12 @@
 94a42284463e9fcf47134c08414ddce1f665f202979995415f85a07724d3a86e  ./certificate/anf-construction.json
 97efc83d975da0dd2f586e7cdf36baf4ac52b200e81d88fc25f88384ec0f572c  ./certificate/verify_anf_structure.py
+ded2f4f2f8cbe659c3e1551ca6b0fe15bd9458c49fbbd089592fe80b38dd6545  ./CITATION.cff
+150a17a9ae0a7db382ad16aba5588fffa093660bc59a3f730dae9c3319989f5b  ./LICENSE
 8cdd0b7cc65909385ca6dc977325ad04caab3a5c36aee92fa623c5b03b7ad47f  ./notes/PRIORITY.md
-a6c05e1995c719cdeddc25b1be72393de271113f3801cdf071b14a82855a1509  ./paper/f4-cist-note.pdf
-f679af60b8e7fdaf8f51fbccfdd073f2c1f5507a2cc6c9f7fc3fc382546b598a  ./paper/f4-cist-note.tex
+54b3d6e2af25397cdcfe70de228025641005a883ca084f0aa8d694ff78ab2a56  ./paper/f4-cist-note.pdf
+340e394dafacdb4f297841a6a782081484f1b28b73591efe63ed9435e2fa49e0  ./paper/f4-cist-note.tex
 8375fbb9e96ec2391c7dc23ab05887a2cc782c8390221bb0c74425216a6dc9e7  ./PROVENANCE.md
-2a971dfadd49e3b228dd0bb3dbcfe2f182f74337598f7f1aa0f752eef1602f0e  ./README.md
+e16f77124e21ec1bd8603463022062ffcd9297ef1ea047af4e4f1e6c339208fa  ./README.md
 0464fa6ff11277bdfe3a87d7ad7b7c0df1deefe330e627087a05d0c3a5ddf896  ./searches/ENVIRONMENT.md
 122107fe597f2d1f31e77054f3f46f40e69f8058736b1b25e3789c4982a1287b  ./searches/results-affine-127.json
 0a8703530c4c2534813f4e72eecbd8715c41870af9bb66ca91762436041c6f74  ./searches/results-anf-degree1.json
