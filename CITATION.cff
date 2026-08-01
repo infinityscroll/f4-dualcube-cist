@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use this construction, certificate, or code, please cite it as
+  below. See PROVENANCE.md for how the artifacts were produced (the search
+  programs, certificate, and initial drafts were produced with AI
+  assistance under the author's direction).
+type: dataset
+title: >-
+  An explicit construction of two completely independent spanning trees in
+  the four-dimensional dual-cube
+authors:
+  - family-names: Prajapati
+    given-names: Jitendra
+    affiliation: Indian Institute of Technology Madras
+version: 1.0.0
+date-released: "2026-08-02"
+url: "https://github.com/infinityscroll/f4-dualcube-cist"
+license: CC-BY-4.0
+keywords:
+  - dual-cube
+  - completely independent spanning trees
+  - explicit certificate
+  - graph theory
+abstract: >-
+  A ten-term cubic Boolean rule over the seven vertex bits partitions the
+  128-vertex dual-cube F_4 into the internal-vertex sets of two completely
+  independent spanning trees, settling the case left open in
+  arXiv:2607.25917 and completing the classification that F_n has two
+  CISTs exactly when n >= 4. Includes solver-free verifiers and exact
+  bounded search records. Priority is provisional pending expert review.

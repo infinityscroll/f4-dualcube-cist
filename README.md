@@ -70,6 +70,12 @@ descriptions or arbitrary pairs of CISTs. See `searches/ENVIRONMENT.md`.
 - `notes/PRIORITY.md` — priority-search status and limits
 - `PROVENANCE.md` — how this was produced and what is/isn't established
 
+## License and citation
+
+Documentation, manuscript, and certificate data: **CC BY 4.0** (attribution
+required). Code: **MIT**. If you use this construction or its artifacts,
+please cite it — see `CITATION.cff`.
+
 ## Credits
 
 The CIST-partition characterization used above is due to T. Araki
