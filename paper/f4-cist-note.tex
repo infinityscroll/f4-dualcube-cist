@@ -1,0 +1,239 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Two completely independent spanning trees in the\\ dual-cube $F_4$:
+a compact algebraic certificate}
+% TODO: set the author name before submission; see the Acknowledgements
+% for the required AI-tooling disclosure.
+\author{[Author]}
+\date{August 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Lalou, Mbarek, Skender, and Togni (arXiv:2607.25917) proved that the
+$n$-dimensional dual-cube $F_n$ admits two completely independent spanning
+trees for every $n\ge 5$, that none exist for $n\le 3$, and identified
+$F_4$ as the first unresolved case, reporting more than $700$ hours of
+inconclusive computation. We resolve this case affirmatively: $F_4$ admits
+two completely independent spanning trees, completing the classification
+($F_n$ admits two such trees exactly when $n\ge 4$). The construction is
+given by a single ten-term cubic polynomial over $\mathbb{F}_2$ in the seven
+vertex bits, whose zero and one classes are the internal-vertex sets of the
+two trees; correctness reduces to finite connectivity checks and is
+machine-verified by a solver-free program included with the certificate.
+The case is extremal: the two trees use $254$ of the $256$ edges. Within the
+natural exact-complement search model, we also report exact infeasibility
+results showing the rule is model-minimal at ten terms.
+\end{abstract}
+
+\section{Introduction}
+
+Let $G$ be a simple undirected graph. Spanning trees $T_1,\dots,T_k$ of $G$
+are \emph{completely independent} (CISTs) if for every pair of vertices
+$x,y$, the $k$ paths joining $x$ and $y$ in the respective trees are
+pairwise edge-disjoint and internally vertex-disjoint. The notion was
+introduced by Hasunuma~\cite{Hasunuma2001}, who also proved that deciding
+the existence of two CISTs is NP-complete~\cite{Hasunuma2002}; CISTs
+support fault-tolerant routing and reliable broadcasting in interconnection
+networks (see the survey~\cite{ChengWangFan2023}).
+
+The \emph{dual-cube} $F_n$, introduced by Li and Peng~\cite{LiPeng2000}, is
+the $n$-regular graph on vertex set $\{0,1\}^{2n-1}$ in which two vertices
+adjacent differ in exactly one bit position $i$, and: if $i$ is the class
+bit (the highest position), the edge is always present; if $i$ lies among
+the $n-1$ low positions, both endpoints have class bit $0$; and if $i$ lies
+among the $n-1$ high non-class positions, both endpoints have class bit
+$1$. Thus $F_4$ has $128$ vertices, degree $4$, and $256$ edges, and
+consists of sixteen $Q_3$ clusters joined by a perfect matching of $128$
+cross-edges.
+
+Constructions of two CISTs are known for hypercubes and several dense
+hypercube variants~\cite{PaiChang2016}, but the dual-cube is sparse: two
+edge-disjoint spanning trees of $F_n$ require $2(2^{2n-1}-1)$ edges, which
+exceeds $n\cdot 2^{2n-2}$ for $n\le 3$. Lalou, Mbarek, Skender, and
+Togni~\cite{Lalou2026} proved that $F_n$ admits two CISTs for every
+$n\ge 5$ by a recursive construction, observed the edge-count obstruction
+for $n\le 3$, and stated that $F_4$ --- where two spanning trees would have
+to use $254$ of the $256$ edges --- was left unresolved even after more
+than $700$ hours of computation. This note settles that case.
+
+\begin{theorem}\label{thm:main}
+$F_4$ admits two completely independent spanning trees. Consequently, the
+dual-cube $F_n$ admits two completely independent spanning trees if and
+only if $n\ge 4$.
+\end{theorem}
+
+\section{The construction}
+
+Label a vertex $v\in\{0,1\}^7$ of $F_4$ by bits $x_0,\dots,x_6$ (bit $6$ is
+the class bit). Define $z\colon V(F_4)\to\mathbb{F}_2$ by
+\begin{equation}\label{eq:anf}
+z(v) \;=\; x_0x_1 \oplus x_2 \oplus x_1x_2 \oplus x_1x_3 \oplus x_3x_4
+\oplus x_1x_5 \oplus x_4x_5 \oplus x_0x_6 \oplus x_3x_6 \oplus x_2x_4x_6 .
+\end{equation}
+Let $V_0=\{v : z(v)=0\}$ and $V_1=\{v : z(v)=1\}$.
+
+\begin{proposition}\label{prop:partition}
+$|V_0|=|V_1|=64$; each induced subgraph $F_4[V_i]$ is connected with exactly
+$64$ edges (hence unicyclic); and the $128$ cut edges between $V_0$ and
+$V_1$ form exactly two connected components, each with $64$ vertices and
+$64$ edges (hence unicyclic).
+\end{proposition}
+
+Proposition~\ref{prop:partition} is a finite statement checked directly by
+the verification program described in Section~\ref{sec:verification}.
+
+By Araki's characterization~\cite{Araki2014} (as restated
+in~\cite{QinHaoWu2022}), a connected graph $G$ has two CISTs if and only if
+$V(G)$ admits a partition $\{V_0,V_1\}$ such that each induced subgraph
+$G[V_i]$ is connected and the bipartite graph on the cut edges has no tree
+component; the trees may then be chosen so that $V_i$ is exactly the set of
+internal vertices of $T_i$. Since unicyclic components are not trees,
+Proposition~\ref{prop:partition} shows $\{V_0,V_1\}$ is such a partition,
+proving Theorem~\ref{thm:main}.
+
+The certificate also pins the two trees explicitly, so no appeal
+to~\cite{Araki2014} is needed for correctness: deleting the edge $(0,64)$
+from the unique cycle of $F_4[V_0]$ and the edge $(21,85)$ from the unique
+cycle of $F_4[V_1]$, and orienting each cut unicycle functionally (every
+vertex acquiring exactly one outgoing cut edge), yields trees
+\[
+T_0 \;=\; \bigl(E(F_4[V_0])\setminus\{(0,64)\}\bigr)\ \cup\
+\{(u,\mathrm{out}(u)) : u\in V_1\},
+\qquad
+T_1 \text{ symmetrically},
+\]
+each with $127$ edges. The two unused edges of $F_4$ are exactly $(0,64)$
+and $(21,85)$.
+
+\section{Verification}\label{sec:verification}
+
+The construction is distributed as a short JSON certificate together with a
+verifier that uses only the Python standard library (no solver). The
+verifier (i) rebuilds $F_4$ from the bit definition above, (ii) evaluates
+the polynomial~\eqref{eq:anf} and checks Proposition~\ref{prop:partition},
+(iii) reconstructs $T_0$ and $T_1$ and checks that they are edge-disjoint
+spanning trees whose internal-vertex sets are exactly $V_0$ and $V_1$, and
+(iv) for all $\binom{128}{2}=8128$ vertex pairs directly checks that the
+two tree paths are edge-disjoint and internally vertex-disjoint. Step (iv)
+is the definition of complete independence, so correctness rests only on
+this direct audit. An independent fixed-edge-list witness passes a second,
+separate verifier.
+
+\section{Simplicity of the rule}
+
+The rule~\eqref{eq:anf} was found with a CP-SAT model whose Boolean
+$z$-variables are constrained to a low-degree algebraic normal form and in
+which every vertex is internal in exactly one tree, with $64$ vertices in
+each class. (This exact-complement pattern is a genuine model restriction:
+by Hasunuma's characterization no vertex is internal in both trees, but a
+general CIST pair may contain vertices that are leaves in both.) Within
+this model the solver returned \emph{exact} infeasibility --- not timeouts
+--- for:
+
+\begin{itemize}
+\item all $127$ nonconstant affine rules $z(v)=\mathrm{parity}(v\wedge m)$;
+\item every degree-$1$ ANF;
+\item every ANF of degree at most $3$ with at most \emph{nine} nonconstant
+terms (a separate run with a ten-term budget produced~\eqref{eq:anf}, which
+is therefore model-minimal);
+\item all separable rules $f(x_0,x_1,x_2)\oplus g(x_3,x_4,x_5)\oplus
+\alpha x_6$ and eight relation-based rules $h(\mathrm{op}(A,B))\oplus\alpha
+x_6$ for $\mathrm{op}\in\{\oplus, +\bmod 8, -\bmod 8,
+\mathrm{Gray}(A)\oplus\mathrm{Gray}(B)\}$.
+\end{itemize}
+
+% TODO(degree-2): replace this sentence with the completed outcome of the
+% degree-2 run before submission.
+A degree-$2$ search had not completed at the time of writing, so degree $3$
+is not proved to be the minimum ANF degree. These statements are solver
+outcomes for the stated finite models; they are not solver-independent
+unsatisfiability certificates and make no claim about arbitrary
+descriptions or CIST pairs outside the model.
+
+\begin{remark}
+$F_4$ has the compound form $K_{8,8}(Q_3)$. Known CIST results for compound
+graphs~\cite{QinHaoChang2020} concern clusters that are complete graphs
+(as in $L\text{-}HSDC_m(m)=Q_m(K_m)$) and proceed via edge-disjoint
+Hamiltonian cycles with $K_{2n}$ clusters~\cite{ChengWangFan2023}; they do
+not apply here, since $Q_3$ is not complete and its $12$ edges cannot carry
+two edge-disjoint spanning trees on $8$ vertices.
+\end{remark}
+
+\section*{Data availability}
+
+The certificate, both verifiers, and the exact search outcomes are
+available at \texttt{[repository URL]}. Verification requires only
+\texttt{python3 verify\_anf\_structure.py anf-construction.json}.
+
+\section*{Acknowledgements}
+
+The search programs, the certificate, and an initial draft of this note
+were produced with AI assistance (OpenAI Codex, with subsequent
+verification and preparation assisted by Claude); the author directed the
+work, independently re-verified the construction, and takes full
+responsibility for the content. A documented literature search located no
+earlier construction of two completely independent spanning trees in
+$F_4$; no claim of priority is made pending expert review.
+
+\begin{thebibliography}{9}
+
+\bibitem{Hasunuma2001}
+T.~Hasunuma,
+Completely independent spanning trees in the underlying graph of a line
+digraph, \emph{Discrete Math.} 234 (2001) 149--157.
+
+\bibitem{Hasunuma2002}
+T.~Hasunuma,
+Completely independent spanning trees in maximal planar graphs,
+in: \emph{Proc. 28th Int. Workshop on Graph-Theoretic Concepts in Computer
+Science (WG 2002)}, LNCS 2573, Springer, 2002, pp. 235--245.
+
+\bibitem{Araki2014}
+T.~Araki,
+Dirac's condition for completely independent spanning trees,
+\emph{J. Graph Theory} 77 (2014) 171--179.
+
+\bibitem{LiPeng2000}
+Y.~Li and S.~Peng,
+Dual-cubes: a new interconnection network for high-performance computer
+clusters, in: \emph{Proc. Int. Computer Symposium}, 2000.
+
+\bibitem{PaiChang2016}
+K.-J.~Pai and J.-M.~Chang,
+Constructing two completely independent spanning trees in hypercube-variant
+networks, \emph{Theor. Comput. Sci.} 652 (2016) 28--37.
+
+\bibitem{ChengWangFan2023}
+B.~Cheng, D.~Wang, and J.~Fan,
+Independent spanning trees in networks: a survey,
+\emph{ACM Comput. Surv.} 55(14s) (2023) Article 335.
+
+\bibitem{QinHaoChang2020}
+X.-W.~Qin, R.-X.~Hao, and J.-M.~Chang,
+The existence of completely independent spanning trees for some compound
+graphs, \emph{IEEE Trans. Parallel Distrib. Syst.} 31(1) (2020) 201--210.
+
+\bibitem{QinHaoWu2022}
+X.-W.~Qin, R.-X.~Hao, and J.~Wu,
+Construction of dual-CISTs on an infinite class of networks,
+\emph{IEEE Trans. Parallel Distrib. Syst.} 33(8) (2022) 1902--1910.
+
+\bibitem{Lalou2026}
+M.~Lalou, N.~Mbarek, A.~Skender, and O.~Togni,
+Constructing two completely independent spanning trees in the dual-cube,
+arXiv:2607.25917 (2026).
+
+\end{thebibliography}
+
+\end{document}

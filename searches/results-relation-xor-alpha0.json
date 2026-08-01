@@ -1,0 +1,8 @@
+{
+  "operation": "xor",
+  "alpha": 0,
+  "status": "INFEASIBLE",
+  "wall_seconds": 0.269558,
+  "branches": 16937,
+  "conflicts": 402
+}

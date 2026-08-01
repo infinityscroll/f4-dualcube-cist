@@ -1,0 +1,1031 @@
+{
+  "graph": "four-dimensional dual-cube F_4",
+  "search_scope": [
+    1,
+    127
+  ],
+  "seconds_per_mask": 10.0,
+  "workers": 8,
+  "random_seed_base": 20260802,
+  "elapsed_wall_seconds": 15.804957866668701,
+  "status_semantics": "INFEASIBLE is proved for the CP-SAT model; UNKNOWN is only a timeout",
+  "records": [
+    {
+      "mask_decimal": 1,
+      "mask_binary_bit6_to_bit0": "0000001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014313000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 2,
+      "mask_binary_bit6_to_bit0": "0000010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014205,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 3,
+      "mask_binary_bit6_to_bit0": "0000011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014106,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 4,
+      "mask_binary_bit6_to_bit0": "0000100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014228000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 5,
+      "mask_binary_bit6_to_bit0": "0000101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014091000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 6,
+      "mask_binary_bit6_to_bit0": "0000110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.017009,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 7,
+      "mask_binary_bit6_to_bit0": "0000111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.017820000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 8,
+      "mask_binary_bit6_to_bit0": "0001000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.043825,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 9,
+      "mask_binary_bit6_to_bit0": "0001001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.021289000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 10,
+      "mask_binary_bit6_to_bit0": "0001010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.017829,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 11,
+      "mask_binary_bit6_to_bit0": "0001011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.032024000000000004,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 12,
+      "mask_binary_bit6_to_bit0": "0001100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.015832000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 13,
+      "mask_binary_bit6_to_bit0": "0001101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.055196,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 14,
+      "mask_binary_bit6_to_bit0": "0001110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.029947,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 15,
+      "mask_binary_bit6_to_bit0": "0001111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.028360000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 16,
+      "mask_binary_bit6_to_bit0": "0010000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013708000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 17,
+      "mask_binary_bit6_to_bit0": "0010001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012797000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 18,
+      "mask_binary_bit6_to_bit0": "0010010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.027082000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 19,
+      "mask_binary_bit6_to_bit0": "0010011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.034445,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 20,
+      "mask_binary_bit6_to_bit0": "0010100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.02662,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 21,
+      "mask_binary_bit6_to_bit0": "0010101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.031962000000000004,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 22,
+      "mask_binary_bit6_to_bit0": "0010110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.03003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 23,
+      "mask_binary_bit6_to_bit0": "0010111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.037347000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 24,
+      "mask_binary_bit6_to_bit0": "0011000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.024028,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 25,
+      "mask_binary_bit6_to_bit0": "0011001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.02579,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 26,
+      "mask_binary_bit6_to_bit0": "0011010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.041104,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 27,
+      "mask_binary_bit6_to_bit0": "0011011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014318,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 28,
+      "mask_binary_bit6_to_bit0": "0011100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.034646,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 29,
+      "mask_binary_bit6_to_bit0": "0011101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.020481000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 30,
+      "mask_binary_bit6_to_bit0": "0011110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.025294,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 31,
+      "mask_binary_bit6_to_bit0": "0011111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.039969000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 32,
+      "mask_binary_bit6_to_bit0": "0100000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013482000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 33,
+      "mask_binary_bit6_to_bit0": "0100001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.047027000000000006,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 34,
+      "mask_binary_bit6_to_bit0": "0100010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.037063000000000006,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 35,
+      "mask_binary_bit6_to_bit0": "0100011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.051570000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 36,
+      "mask_binary_bit6_to_bit0": "0100100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.032354,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 37,
+      "mask_binary_bit6_to_bit0": "0100101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.038842,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 38,
+      "mask_binary_bit6_to_bit0": "0100110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.05788,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 39,
+      "mask_binary_bit6_to_bit0": "0100111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.030493000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 40,
+      "mask_binary_bit6_to_bit0": "0101000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.030574,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 41,
+      "mask_binary_bit6_to_bit0": "0101001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.023198,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 42,
+      "mask_binary_bit6_to_bit0": "0101010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.021786,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 43,
+      "mask_binary_bit6_to_bit0": "0101011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.045146000000000006,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 44,
+      "mask_binary_bit6_to_bit0": "0101100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.01653,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 45,
+      "mask_binary_bit6_to_bit0": "0101101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013985000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 46,
+      "mask_binary_bit6_to_bit0": "0101110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 47,
+      "mask_binary_bit6_to_bit0": "0101111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.066156,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 48,
+      "mask_binary_bit6_to_bit0": "0110000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.019069000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 49,
+      "mask_binary_bit6_to_bit0": "0110001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013188,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 50,
+      "mask_binary_bit6_to_bit0": "0110010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012979000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 51,
+      "mask_binary_bit6_to_bit0": "0110011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.042606000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 52,
+      "mask_binary_bit6_to_bit0": "0110100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.015181000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 53,
+      "mask_binary_bit6_to_bit0": "0110101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.031956000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 54,
+      "mask_binary_bit6_to_bit0": "0110110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.028967000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 55,
+      "mask_binary_bit6_to_bit0": "0110111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.040717,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 56,
+      "mask_binary_bit6_to_bit0": "0111000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.030457,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 57,
+      "mask_binary_bit6_to_bit0": "0111001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.044414,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 58,
+      "mask_binary_bit6_to_bit0": "0111010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.040889,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 59,
+      "mask_binary_bit6_to_bit0": "0111011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.028709000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 60,
+      "mask_binary_bit6_to_bit0": "0111100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014482,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 61,
+      "mask_binary_bit6_to_bit0": "0111101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014182,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 62,
+      "mask_binary_bit6_to_bit0": "0111110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014181000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 63,
+      "mask_binary_bit6_to_bit0": "0111111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.049008,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 64,
+      "mask_binary_bit6_to_bit0": "1000000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.015603,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 65,
+      "mask_binary_bit6_to_bit0": "1000001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014766000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 66,
+      "mask_binary_bit6_to_bit0": "1000010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014689,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 67,
+      "mask_binary_bit6_to_bit0": "1000011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.048839,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 68,
+      "mask_binary_bit6_to_bit0": "1000100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014605000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 69,
+      "mask_binary_bit6_to_bit0": "1000101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.042545,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 70,
+      "mask_binary_bit6_to_bit0": "1000110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.063583,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 71,
+      "mask_binary_bit6_to_bit0": "1000111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.015091,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 72,
+      "mask_binary_bit6_to_bit0": "1001000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.048502,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 73,
+      "mask_binary_bit6_to_bit0": "1001001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013853,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 74,
+      "mask_binary_bit6_to_bit0": "1001010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.083821,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 75,
+      "mask_binary_bit6_to_bit0": "1001011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.09537100000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 76,
+      "mask_binary_bit6_to_bit0": "1001100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.06922600000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 77,
+      "mask_binary_bit6_to_bit0": "1001101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.017082,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 78,
+      "mask_binary_bit6_to_bit0": "1001110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012267,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 79,
+      "mask_binary_bit6_to_bit0": "1001111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.073951,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 80,
+      "mask_binary_bit6_to_bit0": "1010000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.034996,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 81,
+      "mask_binary_bit6_to_bit0": "1010001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.017278,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 82,
+      "mask_binary_bit6_to_bit0": "1010010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.047740000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 83,
+      "mask_binary_bit6_to_bit0": "1010011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.023476,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 84,
+      "mask_binary_bit6_to_bit0": "1010100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013871000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 85,
+      "mask_binary_bit6_to_bit0": "1010101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.020908000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 86,
+      "mask_binary_bit6_to_bit0": "1010110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013391,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 87,
+      "mask_binary_bit6_to_bit0": "1010111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013782,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 88,
+      "mask_binary_bit6_to_bit0": "1011000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.058789,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 89,
+      "mask_binary_bit6_to_bit0": "1011001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012818000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 90,
+      "mask_binary_bit6_to_bit0": "1011010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.022527000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 91,
+      "mask_binary_bit6_to_bit0": "1011011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.060486000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 92,
+      "mask_binary_bit6_to_bit0": "1011100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.041239000000000005,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 93,
+      "mask_binary_bit6_to_bit0": "1011101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012089,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 94,
+      "mask_binary_bit6_to_bit0": "1011110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012165,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 95,
+      "mask_binary_bit6_to_bit0": "1011111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.03871,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 96,
+      "mask_binary_bit6_to_bit0": "1100000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.052699,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 97,
+      "mask_binary_bit6_to_bit0": "1100001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.039652,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 98,
+      "mask_binary_bit6_to_bit0": "1100010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.046865000000000004,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 99,
+      "mask_binary_bit6_to_bit0": "1100011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012184,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 100,
+      "mask_binary_bit6_to_bit0": "1100100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014105000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 101,
+      "mask_binary_bit6_to_bit0": "1100101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.018215000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 102,
+      "mask_binary_bit6_to_bit0": "1100110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.035052,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 103,
+      "mask_binary_bit6_to_bit0": "1100111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014905000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 104,
+      "mask_binary_bit6_to_bit0": "1101000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013721,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 105,
+      "mask_binary_bit6_to_bit0": "1101001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.027896,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 106,
+      "mask_binary_bit6_to_bit0": "1101010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013358,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 107,
+      "mask_binary_bit6_to_bit0": "1101011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.034722,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 108,
+      "mask_binary_bit6_to_bit0": "1101100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.044117,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 109,
+      "mask_binary_bit6_to_bit0": "1101101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.012206000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 110,
+      "mask_binary_bit6_to_bit0": "1101110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.066706,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 111,
+      "mask_binary_bit6_to_bit0": "1101111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014490000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 112,
+      "mask_binary_bit6_to_bit0": "1110000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014022000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 113,
+      "mask_binary_bit6_to_bit0": "1110001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.02509,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 114,
+      "mask_binary_bit6_to_bit0": "1110010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.025663000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 115,
+      "mask_binary_bit6_to_bit0": "1110011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.027687000000000003,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 116,
+      "mask_binary_bit6_to_bit0": "1110100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013254,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 117,
+      "mask_binary_bit6_to_bit0": "1110101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.021229,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 118,
+      "mask_binary_bit6_to_bit0": "1110110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014373,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 119,
+      "mask_binary_bit6_to_bit0": "1110111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.040884000000000004,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 120,
+      "mask_binary_bit6_to_bit0": "1111000",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.029364,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 121,
+      "mask_binary_bit6_to_bit0": "1111001",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.030156000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 122,
+      "mask_binary_bit6_to_bit0": "1111010",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.013831000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 123,
+      "mask_binary_bit6_to_bit0": "1111011",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.044095,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 124,
+      "mask_binary_bit6_to_bit0": "1111100",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.026413000000000002,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 125,
+      "mask_binary_bit6_to_bit0": "1111101",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.014348000000000001,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 126,
+      "mask_binary_bit6_to_bit0": "1111110",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.035248,
+      "branches": 0,
+      "conflicts": 0
+    },
+    {
+      "mask_decimal": 127,
+      "mask_binary_bit6_to_bit0": "1111111",
+      "status": "INFEASIBLE",
+      "wall_seconds": 0.052881000000000004,
+      "branches": 0,
+      "conflicts": 0
+    }
+  ],
+  "hits": []
+}

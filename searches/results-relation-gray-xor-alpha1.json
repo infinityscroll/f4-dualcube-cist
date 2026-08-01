@@ -1,0 +1,8 @@
+{
+  "operation": "gray-xor",
+  "alpha": 1,
+  "status": "INFEASIBLE",
+  "wall_seconds": 0.19562000000000002,
+  "branches": 15961,
+  "conflicts": 25
+}

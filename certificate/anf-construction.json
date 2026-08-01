@@ -1,0 +1,20 @@
+{
+  "description": "Ten-term cubic-ANF partition-and-unicycles construction of two CISTs in F_4",
+  "dimension": 4,
+  "vertex_count": 128,
+  "vertex_bit_semantics": "vertex v has Boolean coordinates x_i equal to bit i of v, for i=0,...,6",
+  "tree1_internal_anf_monomial_masks_decimal": [3, 4, 6, 10, 24, 34, 48, 65, 72, 84],
+  "tree1_internal_mask_hex": "1dd1edde2ee22112b88bb8748bb874b8",
+  "induced_unique_cycles": {
+    "tree0_internal": [0, 2, 66, 82, 18, 16, 80, 64],
+    "tree1_internal": [21, 23, 87, 119, 103, 111, 47, 45, 109, 77, 93, 85]
+  },
+  "omitted_induced_edges": {
+    "tree0": [0, 64],
+    "tree1": [21, 85]
+  },
+  "directed_cycles_of_cut_graph": [
+    [29, 31, 95, 87, 71, 103, 39, 37, 101, 109, 125, 93],
+    [8, 10, 74, 90, 26, 24, 88, 72]
+  ]
+}

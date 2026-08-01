@@ -1,0 +1,12 @@
+{
+  "graph": "four-dimensional dual-cube F_4",
+  "max_anf_degree": 3,
+  "monomial_variable_count": 64,
+  "optimized_sparsity": false,
+  "maximum_nonconstant_terms_constraint": 9,
+  "status": "INFEASIBLE",
+  "wall_seconds": 602.860618,
+  "branches": 7009316,
+  "conflicts": 2394176,
+  "status_semantics": "FEASIBLE/OPTIMAL emits a checkable witness; UNKNOWN is only timeout"
+}

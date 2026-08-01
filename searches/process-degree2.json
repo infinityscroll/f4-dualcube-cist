@@ -1,0 +1,5 @@
+{
+  "command": "/opt/mathenv/bin/python /tmp/search_anf_internal.py --max-degree 2 --seconds 1800 --workers 8 --output /tmp/f4-anf-degree2.json",
+  "name": "f4-anf-degree2-20260802",
+  "waitForCompletion": true
+}

@@ -1,0 +1,8 @@
+{
+  "operation": "sub",
+  "alpha": 0,
+  "status": "INFEASIBLE",
+  "wall_seconds": 0.169915,
+  "branches": 16669,
+  "conflicts": 264
+}

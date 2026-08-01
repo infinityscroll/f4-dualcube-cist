@@ -1,0 +1,8 @@
+{
+  "operation": "add",
+  "alpha": 1,
+  "status": "INFEASIBLE",
+  "wall_seconds": 0.182515,
+  "branches": 16291,
+  "conflicts": 6
+}
