@@ -45,7 +45,8 @@ Within the exact-complement CP-SAT models in `searches/` (each vertex
 internal in exactly one tree):
 
 - all 127 nonconstant affine rules on the seven bits are infeasible;
-- degree-1 ANF is infeasible;
+- degree-≤2 ANF is infeasible (degree 3 is the minimum ANF degree in the
+  model);
 - degree-≤3 ANF with at most nine nonconstant terms is infeasible — the
   displayed ten-term rule is model-minimal;
 - separable rules `f(x0..x2) ⊕ g(x3..x5) ⊕ α·x6` and eight tested

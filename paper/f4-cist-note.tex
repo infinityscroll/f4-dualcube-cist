@@ -143,7 +143,8 @@ this model the solver returned \emph{exact} infeasibility --- not timeouts
 
 \begin{itemize}
 \item all $127$ nonconstant affine rules $z(v)=\mathrm{parity}(v\wedge m)$;
-\item every degree-$1$ ANF;
+\item every ANF of degree at most $2$ (so degree $3$ is the minimum ANF
+degree within the model);
 \item every ANF of degree at most $3$ with at most \emph{nine} nonconstant
 terms (a separate run with a ten-term budget produced~\eqref{eq:anf}, which
 is therefore model-minimal);
@@ -153,10 +154,7 @@ x_6$ for $\mathrm{op}\in\{\oplus, +\bmod 8, -\bmod 8,
 \mathrm{Gray}(A)\oplus\mathrm{Gray}(B)\}$.
 \end{itemize}
 
-% TODO(degree-2): replace this sentence with the completed outcome of the
-% degree-2 run before submission.
-A degree-$2$ search had not completed at the time of writing, so degree $3$
-is not proved to be the minimum ANF degree. These statements are solver
+These statements are solver
 outcomes for the stated finite models; they are not solver-independent
 unsatisfiability certificates and make no claim about arbitrary
 descriptions or CIST pairs outside the model.

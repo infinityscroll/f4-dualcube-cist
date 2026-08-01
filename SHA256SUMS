@@ -1,13 +1,13 @@
 94a42284463e9fcf47134c08414ddce1f665f202979995415f85a07724d3a86e  ./certificate/anf-construction.json
 de10397600998ad9fe8c1a48571a87cc80c4ade38b5a158c93617c8e5a3376c5  ./certificate/verify_anf_structure.py
 e9e6b43ff4136e4b9412ab371c9f6de1ffc3fc5d2c0313ab85a8f3db2db99227  ./notes/PRIORITY.md
-3250bb157469f33e591a7da67b3f5aec0904d686255848406ba02a4882d6ec31  ./paper/f4-cist-note.pdf
-85f92b80e72d647c111152c78cb4dc72ce0973cc24d96fed8a0421e038e77390  ./paper/f4-cist-note.tex
+e2bb1448d19cc96ff86dc05fea36c66bffcb5db425b9c32c56130822cec63d58  ./paper/f4-cist-note.pdf
+d79a10a4589420a2965d3f8e08ef7edf647f63e4190053ee66ba0c3d2dbc4bae  ./paper/f4-cist-note.tex
 8375fbb9e96ec2391c7dc23ab05887a2cc782c8390221bb0c74425216a6dc9e7  ./PROVENANCE.md
-10d9eda8e952a13652374fe3445cb761ba8c209d3b4cf5a49ebfc334f26cbd25  ./README.md
-414078d9fe03dcc9b51396a3a97756d6f8ef53b92a6c87f9f2e3e9f3bf7c7d9f  ./searches/process-degree2.json
+0feb6885f5d0e7cf4a007201a2fcfe63d52a3c46b3a32b69624b8e112b91cbf5  ./README.md
 122107fe597f2d1f31e77054f3f46f40e69f8058736b1b25e3789c4982a1287b  ./searches/results-affine-127.json
 0a8703530c4c2534813f4e72eecbd8715c41870af9bb66ca91762436041c6f74  ./searches/results-anf-degree1.json
+89e3c7d4ad6f1c944b28734e74e607118335ff6fb6d5459ffb1c0757729dae93  ./searches/results-anf-degree2.json
 bd747fca8dd2d73ed52385c2f913919f6c3f964f90f43b9de52b83fabb32a830  ./searches/results-anf-degree3-9terms.json
 2bfc20531e964b281404f4ae0896bb17aca4882436a7fef06cfa36d2bb8c1120  ./searches/results-anf-degree3-sparse.json
 f84c8efbb89224e6574dcb56eb9651c1b5ecee753e428502d948d2c84c8e4443  ./searches/results-anf-degree3.json
